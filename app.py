@@ -1,5 +1,3 @@
-amar a toss_coin pulsando el botón start_button (obtiene el valor True).
-
 import scipy.stats
 import streamlit as st
 import time
